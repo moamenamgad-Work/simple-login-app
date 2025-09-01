@@ -1,0 +1,46 @@
+body{
+    min-height: 90vh;
+    background-image: url(../images/Lofi\ Music\,\ Minimalism.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.login .group{
+	box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+	backdrop-filter: blur(20px);
+    border-radius: 80px;
+}
+
+.login .group h1{
+	color:#C2E3C5 ;
+	font-family: "Bree Serif", serif;
+	border-bottom: 1px #fff dashed ;
+}
+
+.login .group input:focus {
+    outline: none; 
+    border: 2px solid #3A5F5C;
+    box-shadow: 0 0 5px #3A5F5C; ;
+}
+
+.login button{
+    border-color: #C2E3C5;
+    color: aquamarine;
+}
+
+.login button:hover{
+    background-color: #C2E3C5;
+    border: transparent;
+}
+.login .group p a {
+	font-family: "Bree Serif", serif;
+    text-decoration: none;      
+    color:#EBDABE;  
+    font-size: larger;
+    font-weight:500;          
+    transition:border-bottom;
+}
+
+.login .group p a:hover {           
+    border-bottom: 2px dashed #EBDABE ;
+}

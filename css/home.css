@@ -1,0 +1,47 @@
+#welcome{
+    background-image: url(../images/download\ \(2\).jpeg);
+        background-size: cover;
+    background-position: center;
+}
+
+
+.navbar{
+    background-color: #24353F !important;
+    box-shadow: rgb(0, 0, 0,0.5) 0px 20px 30px -10px;    
+    position: absolute;
+    right: 0;
+    left: 0;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: #fff;
+        font-size: 1.25rem;
+}
+
+.navbar .btn button {
+    color: rgba(255, 255, 255, .5);
+    border: 1px solid #009af3;
+    border-radius: 3px;
+    transition: all 0.5s;
+}
+
+.navbar .btn button:hover {
+    color: rgba(255, 255, 255);
+    background-color: #009af3;
+}
+
+main{
+    height: 100vh;
+}
+
+main section{
+    backdrop-filter: blur(10px);
+    color: #0fe3dc;
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+}
+main section h1{
+    font-family: "Bitter", serif;
+    font-size:4rem;
+}
